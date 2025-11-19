@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import Person from "./components/Person";
+import PersonList from "./components/PersonList";
 
 function App() {
   const [people, setPeople] = useState(null);
@@ -34,11 +34,7 @@ function App() {
   if (!people) return <>No results</>;
 
   return (
-    <>
-      {people.map((p) => (
-        <Person key={p.id} person={p} />
-      ))}
-    </>
+    <PersonList people={people}/>
   );
 }
 

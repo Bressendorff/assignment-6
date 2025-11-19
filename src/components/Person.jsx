@@ -1,5 +1,3 @@
-
-
 function Person({person}) {
     return <>
     {person.name}

@@ -1,7 +1,6 @@
 function Person({person}) {
     return <>
-    {person.name}
-    {person.known_for_department}
+    {person.name} (Known for: {person.known_for_department})
     </>
 }
 
